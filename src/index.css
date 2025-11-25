@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core palette extracted from your UI */
+  --color-primary-50:  #F3EFFB;
+  --color-primary-100: #EDE6FA;
+  --color-primary-200: #D8C9F6;
+  --color-primary-300: #C6ADF2;
+  --color-primary-400: #B28AEF;
+  --color-primary-500: #A57FD7; /* main */
+  --color-primary-600: #8F67C3;
+  --color-primary-700: #8668AE;
+  --color-primary-800: #6F4F93;
+  --color-primary-900: #4F3265;
+
+  --color-accent-100: #CFB0F2;
+  --color-accent-200: #B692E1;
+  --color-accent-300: #A897CF;
+
+  --color-muted-50:  #FBFAFF;
+  --color-muted-100: #F6F5FB;
+  --color-muted-200: #F0EEF7;
+  --color-muted-300: #E6E3F1;
+  --color-muted-400: #D9D4EA;
+  --color-muted-500: #BDB3DA;
+
+  --glass: rgba(255,255,255,0.48);
+
+  /* Theme tokens for Tailwind */
+  /* colors: {
+    primary: var(--color-primary-500);
+    primary-50: var(--color-primary-50);
+    primary-100: var(--color-primary-100);
+    primary-200: var(--color-primary-200);
+    primary-300: var(--color-primary-300);
+    primary-400: var(--color-primary-400);
+    primary-500: var(--color-primary-500);
+    primary-600: var(--color-primary-600);
+    primary-700: var(--color-primary-700);
+    primary-800: var(--color-primary-800);
+    primary-900: var(--color-primary-900);
+
+    accent-100: var(--color-accent-100);
+    accent-200: var(--color-accent-200);
+    accent-300: var(--color-accent-300);
+
+    muted-50: var(--color-muted-50);
+    muted-100: var(--color-muted-100);
+    muted-200: var(--color-muted-200);
+    muted-300: var(--color-muted-300);
+    muted-400: var(--color-muted-400);
+    muted-500: var(--color-muted-500);
+
+    glass: var(--glass);
+  } */
+}
+
